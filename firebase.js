@@ -6,7 +6,7 @@ import { getFirestore } from "firebase/firestore"; // Import for Firestore Datab
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyC_vb0CylrU7Emj8NdjRJnYbh1apkvUfa0",
+  apiKey: "",
   authDomain: "study-group-app-c4e6d.firebaseapp.com",
   projectId: "study-group-app-c4e6d",
   storageBucket: "study-group-app-c4e6d.appspot.com", // Corrected storageBucket
